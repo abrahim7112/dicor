@@ -1,0 +1,19 @@
+{
+  "name": "مِساحة — دهانات وديكورات وترميم",
+  "short_name": "مِساحة",
+  "description": "استوديو دهانات وديكورات وترميم وتشطيبات في الرياض.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f5ef",
+  "theme_color": "#1b1a18",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
